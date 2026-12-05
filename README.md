@@ -1,4 +1,4 @@
-For my forensics science class, we had an assignment where we were supposed to
+For my forensics science class, we had an assignment in where we were supposed to
 calculate the temperature of a dead body after it had been dead for x hours,
 considering normal ambient temperature. So, I created an algorithm to automate
 the calculations of body temperature after death (TOD).
